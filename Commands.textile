@@ -5,3 +5,12 @@ USE record_company;
 CREATE TABLE test (
 	test_column INT
 );
+
+
+Primary key
+
+key that refers to a unique table content
+
+Foreign key
+
+key that refers to another table's unique content
